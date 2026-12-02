@@ -30,8 +30,8 @@ PHP · MySQL · HTML · CSS
 Requisitos: PHP com extensão MySQL e servidor MySQL.
 
 ```bash
-git clone https://github.com/TheLastRenato/gestao_empresas.git
-cd gestao_empresas
+git clone https://github.com/TheLastRenato/gestao-autoescola.git
+cd gestao-autoescola
 ```
 
 Configure a conexão localmente em `conexao.php`, sem publicar credenciais. O esquema SQL não está presente na árvore atual; será necessário recuperá-lo ou recriar as tabelas compatíveis antes de usar o sistema.
